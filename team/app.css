@@ -35,3 +35,33 @@ html,body{background:linear-gradient(155deg,#dff3ec 0%,#fdf6e3 52%,#fdeef2 100%)
 .k-table th{background:#e6f7f1;color:#14594d}
 @media(prefers-reduced-motion:reduce){.k-btn,.hine-tab,.hine-chip,.hine-seg-b,.hine-yn{transition:none}}
 @media print{html,body{background:#fff}.k-card{box-shadow:none;margin:0;border-radius:0}}
+
+/* Child-friendly soft theme v3 (2026-12-12) */
+html,body{background-color:#fffaf1;background-image:radial-gradient(rgba(251,113,133,.16) 2.2px,transparent 2.6px),radial-gradient(rgba(20,184,166,.15) 2.2px,transparent 2.6px),radial-gradient(rgba(245,158,11,.16) 2px,transparent 2.4px);background-size:34px 34px,46px 46px,58px 58px;background-position:0 0,14px 18px,26px 8px}
+.k-card{background:rgba(255,255,255,.94);border:2px solid #ffe4ec;box-shadow:0 20px 55px rgba(190,120,90,.16)}
+.hine-banner{background:linear-gradient(125deg,#fff7e0 0%,#e7fbf1 48%,#eaf4ff 100%);border:2px dashed rgba(20,184,166,.45);border-radius:30px;padding:24px 20px 20px;box-shadow:0 16px 36px rgba(20,90,77,.13)}
+.hine-banner::before{width:auto;height:12px;inset:0 0 auto 0;border-radius:30px 30px 0 0;background:linear-gradient(90deg,#fb7185,#fbbf24,#34d399,#38bdf8,#a78bfa)}
+.hine-banner::after{width:190px;height:190px;inset-inline-end:-70px;bottom:-105px;background:radial-gradient(circle,rgba(251,191,36,.42),rgba(251,191,36,0) 68%)}
+.hine-art{width:235px;border:5px solid #fff;border-radius:26px;transform:rotate(-2deg);box-shadow:0 14px 28px rgba(190,120,90,.22)}
+.hine-banner-text{background:#ffe4e6;border-color:#fff;color:#9f2d4a;font-family:"Baloo Bhaijaan 2","Reem Kufi",sans-serif;font-size:20px;padding:8px 20px}
+.hine-hosp-ar{font-family:"Baloo Bhaijaan 2","Reem Kufi",sans-serif;color:#115e59}
+.k-header h1{font-family:Fredoka,Georgia,serif;font-weight:600;color:#134e4a}
+.k-header h1::after{width:96px;height:9px;background:radial-gradient(circle at 6px 50%,#fb7185 5px,transparent 6px),radial-gradient(circle at 28px 50%,#f59e0b 5px,transparent 6px),radial-gradient(circle at 50px 50%,#14b8a6 5px,transparent 6px),radial-gradient(circle at 72px 50%,#38bdf8 5px,transparent 6px),radial-gradient(circle at 92px 50%,#a78bfa 4px,transparent 5px)}
+.hine-h2,.k-group h2{font-family:Fredoka,Georgia,serif;color:#115e59}
+.k-btn.is-primary{background:linear-gradient(120deg,#fb7185,#f59e0b);box-shadow:0 10px 22px rgba(251,113,133,.32)}
+.hine-tab.is-on,.hine-chip.is-on{background:linear-gradient(120deg,#14b8a6,#38bdf8);box-shadow:0 8px 18px rgba(56,189,248,.3)}
+.hine-theme .hine-yn.is-on,.hine-theme .hine-seg-b.is-on{background:linear-gradient(120deg,#14b8a6,#34d399)}
+.hine-theme .hine-score.is-on{background:linear-gradient(140deg,#f59e0b,#fb7185);box-shadow:0 7px 16px rgba(245,158,11,.32)}
+.hine-input{background:#fffdf6;border:2px solid #fde3a7;border-radius:16px}
+.hine-input:focus{border-color:#fb7185;box-shadow:0 0 0 4px rgba(251,113,133,.16)}
+.k-callout{background:linear-gradient(120deg,#fff7d6,#e7fbf1);border:2px dashed rgba(245,158,11,.55);border-inline-start:2px dashed rgba(245,158,11,.55)}
+.hine-item{border:2px solid #e2f2ea;border-inline-start:7px solid #34d399;border-radius:22px}
+.hine-item:nth-child(4n+2){border-inline-start-color:#fb7185}
+.hine-item:nth-child(4n+3){border-inline-start-color:#f59e0b}
+.hine-item:nth-child(4n){border-inline-start-color:#38bdf8}
+.hine-item-num{background:#fff1f2;border-color:#fda4af;color:#be3455;font-weight:700}
+.hine-kpi{background:linear-gradient(140deg,#e7fbf1,#eaf4ff)}
+.hine-kpi:nth-child(2n){background:linear-gradient(140deg,#fff1f2,#fff7d6)}
+.hine-tag{background:#fff1f2;border-color:#fda4af;color:#be3455}
+.k-table th{background:#e7fbf1}
+@media print{html,body{background:#fff}.k-card{border:0}}
